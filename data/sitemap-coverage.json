@@ -1,0 +1,16 @@
+{
+  "posts": {
+    "sitemap": 8172,
+    "api": 8172,
+    "not_in_api": [],
+    "not_in_sitemap": []
+  },
+  "pages": {
+    "sitemap": 26,
+    "api": 25,
+    "not_in_api": [
+      "https://cinemayekhanegi.ir"
+    ],
+    "not_in_sitemap": []
+  }
+}

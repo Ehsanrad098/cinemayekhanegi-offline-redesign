@@ -1,0 +1,27 @@
+{
+  "content": {
+    "posts": {
+      "collected": 8172,
+      "expected": 8172
+    },
+    "pages": {
+      "collected": 25,
+      "expected": 25
+    },
+    "categories": {
+      "collected": 20,
+      "expected": 20
+    },
+    "tags": {
+      "collected": 3282,
+      "expected": 3282
+    },
+    "media": {
+      "collected": 8801,
+      "expected": 8810
+    }
+  },
+  "media_files_saved": 8867,
+  "media_files_pending_or_unavailable": 1,
+  "preview": false
+}
